@@ -1,0 +1,15 @@
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Video Chat Cam">
+  <defs>
+    <linearGradient id="vcc-mark" x1="8" y1="8" x2="88" y2="92" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7B45FF"></stop>
+      <stop offset="0.5" stop-color="#6C3BF4"></stop>
+      <stop offset="1" stop-color="#FF3D90"></stop>
+    </linearGradient>
+  </defs>
+  
+  <path d="M30 8h36c12.15 0 22 9.85 22 22v20c0 12.15-9.85 22-22 22H49L31 86V72.7C18.3 71 8 60.3 8 47V30C8 17.85 17.85 8 30 8Z" fill="url(#vcc-mark)"></path>
+  
+  <path d="M41 30.5c0-2.7 2.94-4.37 5.26-3l16.5 9.5c2.3 1.33 2.3 4.66 0 5.99l-16.5 9.5C43.94 58.87 41 57.2 41 54.5v-24Z" fill="#FFFFFF"></path>
+  
+  <circle cx="74" cy="22" r="9" fill="#10D9C4" stroke="#FFFFFF" stroke-width="3.5"></circle>
+</svg>

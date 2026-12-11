@@ -1,0 +1,6 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Videochat Casuale">
+  <rect width="120" height="120" rx="34" fill="#16271e"/>
+  <rect x="24" y="38" width="52" height="44" rx="10" fill="#d9452c"/>
+  <path d="M80 52l18-11v38L80 68V52z" fill="#d9452c"/>
+  <circle cx="50" cy="60" r="9" fill="#16271e"/>
+</svg>

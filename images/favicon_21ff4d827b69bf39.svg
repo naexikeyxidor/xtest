@@ -1,0 +1,10 @@
+<svg width="32" height="32" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="scFav" x1="6" y1="6" x2="42" y2="42" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff1f7a"></stop>
+      <stop offset="1" stop-color="#ff5a3c"></stop>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="url(#scFav)"></rect>
+  <path d="M24 34s-9-5-9-11.2A4.8 4.8 0 0 1 24 19.5 4.8 4.8 0 0 1 33 22.8C33 29 24 34 24 34Z" fill="#fff"></path>
+</svg>

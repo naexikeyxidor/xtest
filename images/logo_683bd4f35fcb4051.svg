@@ -1,0 +1,9 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="OmegleTalk">
+
+  <rect x="5" y="9" width="54" height="38" rx="11" fill="#1e6be0"></rect>
+
+  <path d="M16 44 L16 57 L30 45 Z" fill="#1e6be0"></path>
+
+  <circle cx="25" cy="28" r="6" fill="#ffffff"></circle>
+  <circle cx="42" cy="28" r="6" fill="#ff5c33"></circle>
+</svg>

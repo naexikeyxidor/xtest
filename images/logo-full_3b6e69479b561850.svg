@@ -1,0 +1,18 @@
+<svg width="320" height="72" viewBox="0 0 320 72" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Video Chat Cam">
+  <defs>
+    <linearGradient id="vcc-full" x1="6" y1="8" x2="62" y2="66" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7B45FF"></stop>
+      <stop offset="0.5" stop-color="#6C3BF4"></stop>
+      <stop offset="1" stop-color="#FF3D90"></stop>
+    </linearGradient>
+  </defs>
+  <g transform="translate(2,4)">
+    <path d="M21 4h25c8.5 0 15.4 6.9 15.4 15.4v14c0 8.5-6.9 15.4-15.4 15.4H34l-12.6 11.6V54.7C12.5 53.5 5.6 46 5.6 37.4V19.4C5.6 10.9 12.5 4 21 4Z" fill="url(#vcc-full)"></path>
+    <path d="M28.7 19.7c0-1.9 2.06-3.06 3.68-2.1l11.55 6.65c1.6.93 1.6 3.26 0 4.19l-11.55 6.65c-1.62.96-3.68-.2-3.68-2.1V19.7Z" fill="#FFFFFF"></path>
+    <circle cx="52" cy="15" r="6.3" fill="#10D9C4" stroke="#FFFFFF" stroke-width="2.4"></circle>
+  </g>
+  <g transform="translate(80,0)">
+    <text x="0" y="46" font-family="&#39;Bricolage Grotesque&#39;,&#39;Plus Jakarta Sans&#39;,sans-serif" font-size="34" font-weight="800" letter-spacing="-0.02em" fill="#14111F">videochat</text>
+    <text x="161" y="46" font-family="&#39;Bricolage Grotesque&#39;,&#39;Plus Jakarta Sans&#39;,sans-serif" font-size="34" font-weight="800" letter-spacing="-0.02em" fill="#6C3BF4">.cam</text>
+  </g>
+</svg>

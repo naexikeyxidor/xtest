@@ -1,0 +1,15 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Trans Video Chat Live logomark">
+  <defs>
+    <linearGradient id="tvclPride" x1="14" y1="14" x2="106" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5BCEFA"></stop>
+      <stop offset="0.52" stop-color="#FF4D9D"></stop>
+      <stop offset="1" stop-color="#B14DFF"></stop>
+    </linearGradient>
+  </defs>
+
+  <path d="M34 14 H86 C97.046 14 106 22.954 106 34 V78 C106 89.046 97.046 98 86 98 H58 L40 112 V98 H34 C22.954 98 14 89.046 14 78 V34 C14 22.954 22.954 14 34 14 Z" fill="url(#tvclPride)"></path>
+
+  <path d="M50 41 L78 56 L50 71 Z" fill="#0D0A16"></path>
+
+  <circle cx="96" cy="24" r="11" fill="#FF2E63" stroke="#0D0A16" stroke-width="4"></circle>
+</svg>

@@ -1,0 +1,5 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bate-Papo Ao Vivo">
+  <rect width="120" height="120" rx="34" fill="#1c0f2e"/>
+  <path d="M24 36c0-6.6 5.4-12 12-12h30c6.6 0 12 5.4 12 12v16c0 6.6-5.4 12-12 12H48L36 74V64c-6.6 0-12-5.4-12-12V36z" fill="#ff7a59"/>
+  <path d="M50 62c0-6.6 5.4-12 12-12h24c6.6 0 12 5.4 12 12v14c0 6.6-5.4 12-12 12h-2v10L72 88H62c-6.6 0-12-5.4-12-12V62z" fill="#ff7a59" opacity=".78"/>
+</svg>

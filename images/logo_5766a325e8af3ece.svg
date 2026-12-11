@@ -1,0 +1,22 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="StrangersCam">
+  <defs>
+    <linearGradient id="sc-gold" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e6d29c"></stop>
+      <stop offset="0.5" stop-color="#c1a156"></stop>
+      <stop offset="1" stop-color="#ab9368"></stop>
+    </linearGradient>
+    <radialGradient id="sc-lens" cx="0.38" cy="0.34" r="0.75">
+      <stop stop-color="#f0e2b8"></stop>
+      <stop offset="0.45" stop-color="#c1a156"></stop>
+      <stop offset="1" stop-color="#56452e"></stop>
+    </radialGradient>
+  </defs>
+
+  <rect x="13.5" y="13.5" width="37" height="37" rx="9" transform="rotate(45 32 32)" stroke="url(#sc-gold)" stroke-width="2.4"></rect>
+  <rect x="18.5" y="18.5" width="27" height="27" rx="6" transform="rotate(45 32 32)" stroke="#56452e" stroke-width="1" opacity="0.55"></rect>
+
+  <circle cx="32" cy="32" r="11.5" fill="url(#sc-lens)"></circle>
+  <circle cx="32" cy="32" r="11.5" stroke="#e6d29c" stroke-opacity="0.5" stroke-width="1"></circle>
+
+  <ellipse cx="27.5" cy="27" rx="3.4" ry="2.2" fill="#f5eede" opacity="0.7" transform="rotate(-35 27.5 27)"></ellipse>
+</svg>

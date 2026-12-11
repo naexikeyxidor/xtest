@@ -1,0 +1,20 @@
+<svg width="430" height="96" viewBox="0 0 430 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Trans Video Chat Live">
+  <defs>
+    <linearGradient id="lockPride" x1="8" y1="12" x2="80" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5BCEFA"></stop>
+      <stop offset="0.52" stop-color="#FF4D9D"></stop>
+      <stop offset="1" stop-color="#B14DFF"></stop>
+    </linearGradient>
+
+  </defs>
+
+  <g transform="translate(0,8) scale(0.66)">
+    <path d="M34 14 H86 C97.046 14 106 22.954 106 34 V78 C106 89.046 97.046 98 86 98 H58 L40 112 V98 H34 C22.954 98 14 89.046 14 78 V34 C14 22.954 22.954 14 34 14 Z" fill="url(#lockPride)"></path>
+    <path d="M50 41 L78 56 L50 71 Z" fill="#0D0A16"></path>
+    <circle cx="96" cy="24" r="11" fill="#FF2E63" stroke="#0D0A16" stroke-width="4"></circle>
+  </g>
+
+  <text x="92" y="42" class="brand" font-size="26" font-weight="700" letter-spacing="-0.5" fill="#F3F0FA">Trans Video Chat</text>
+  <text x="92" y="74" class="brand" font-size="26" font-weight="700" letter-spacing="2" fill="#FF4D9D">LIVE</text>
+  <circle cx="158" cy="65" r="4" fill="#FF2E63"></circle>
+</svg>

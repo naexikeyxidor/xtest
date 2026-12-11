@@ -1,0 +1,14 @@
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chat Rooms">
+  <defs>
+    <linearGradient id="crBrand" x1="8" y1="6" x2="88" y2="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8A5CFF"></stop>
+      <stop offset="1" stop-color="#FF4D8D"></stop>
+    </linearGradient>
+  </defs>
+
+  <path d="M48 4C24.4 4 16.6 4 10.3 10.3 4 16.6 4 24.4 4 48s0 31.4 6.3 37.7C16.6 92 24.4 92 48 92s31.4 0 37.7-6.3C92 79.4 92 71.6 92 48s0-31.4-6.3-37.7C79.4 4 71.6 4 48 4Z" fill="url(#crBrand)"></path>
+
+  <path d="M30 28h36a8 8 0 0 1 8 8v18a8 8 0 0 1-8 8H46l-12 10v-10h-4a8 8 0 0 1-8-8V36a8 8 0 0 1 8-8Z" fill="#ffffff"></path>
+
+  <path d="M43 39.5l13 6.8a1.2 1.2 0 0 1 0 2.1l-13 6.8A1.2 1.2 0 0 1 41 54V40.6a1.2 1.2 0 0 1 2-1.1Z" fill="url(#crBrand)"></path>
+</svg>

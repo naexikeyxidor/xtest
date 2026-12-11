@@ -1,0 +1,10 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Talk to Strangers TV">
+  <rect width="120" height="120" rx="34" fill="#e26d5c"></rect>
+
+  <path d="M30 34c0-6.6 5.4-12 12-12h30c6.6 0 12 5.4 12 12v18c0 6.6-5.4 12-12 12H54l-12 11V64h0c-6.6 0-12-5.4-12-12V34z" fill="#ffe1a8"></path>
+
+  <path d="M52 36.5c0-1.9 2.1-3.1 3.8-2.1l14.6 8.6c1.6 1 1.6 3.3 0 4.2l-14.6 8.6c-1.7 1-3.8-.2-3.8-2.1V36.5z" fill="#e26d5c"></path>
+
+  <circle cx="82" cy="78" r="16" fill="#723d46"></circle>
+  <circle cx="82" cy="78" r="6.5" fill="#ffe1a8"></circle>
+</svg>

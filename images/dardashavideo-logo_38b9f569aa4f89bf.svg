@@ -1,0 +1,7 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dardasha Video Chat">
+  <rect width="120" height="120" rx="34" fill="#1c1a2e"/>
+  <path d="M30 40c0-7.7 6.3-14 14-14h32c7.7 0 14 6.3 14 14v22c0 7.7-6.3 14-14 14H58L42 90V76c-6.6 0-12-5.4-12-12V40z" fill="#e8a33d"/>
+  <circle cx="48" cy="51" r="4.5" fill="#1c1a2e"/>
+  <circle cx="60" cy="51" r="4.5" fill="#1c1a2e"/>
+  <circle cx="72" cy="51" r="4.5" fill="#1c1a2e"/>
+</svg>
